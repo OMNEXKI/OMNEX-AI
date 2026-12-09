@@ -78,7 +78,25 @@ Founder & Developer
 
 Matthias Moriggl
 
-Independent AI Developer & Founder of OMNEX.
+Independent AI Developer & Founder of OMNEX
+
+Sponsorship & Partnerships
+
+OMNEX is currently seeking hardware sponsors, technology partners and research collaborations to support the development of its next-generation AI ecosystem.
+
+We are particularly interested in partnerships involving:
+
+* GPU acceleration and AI computing infrastructure
+* High-performance servers and workstations
+* Memory and storage solutions
+* Cloud computing resources
+* Artificial intelligence research and development
+
+We are open to discussing hardware sponsorships, equipment loans, technical collaborations and long-term strategic partnerships.
+
+Potential partners are welcome to get in touch.
+
+Together, we can explore the future of connected intelligence.
 
 ⸻
 
